@@ -913,3 +913,13 @@ html {
 @media (max-width: 640px) {
   .to-top { left: 1rem; right: auto; }
 }
+@media (max-width: 640px) {
+  .to-top {
+    width: 34px;
+    height: 34px;
+    left: 3px;
+    bottom: calc(0.6rem + env(safe-area-inset-bottom, 0px));
+    font-size: 0.95rem;
+    opacity: 0.8;
+  }
+}
