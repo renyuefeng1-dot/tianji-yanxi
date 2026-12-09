@@ -1,23 +1,9 @@
 # 天纪研习
 
-倪海厦《天纪》体系导读静态站：天道（紫微）、人道（六十四卦）、地道（堪舆）、铁板神数，以及课程目录索引。
+倪海厦《天纪》体系的站内文字讲义：天道（紫微斗数）、人道（易经六十四卦）、地道（堪舆阳宅）、铁板神数。
 
 - 在线：https://renyuefeng1-dot.github.io/tianji-yanxi/
-- 本站只写自行撰写的导读与目录，不收录讲义全文或逐字稿。
+- 以站内文字阅读为主；B 站原课视频只作为可选的「原课对照」。
+- 顶部和页脚都有「‹ 返回炉边」，回到炉边论坛发现页 https://forum.lubian.site/#discover （当前窗口打开）。
+- 讲义为我们自行撰写的讲解，不收录倪师讲义、逐字稿或公开语料库中的倪师原话。
 - 《天纪》著作权归倪海厦先生及其权利继承人；仅供非商业学习研究。
-
-## 本地预览
-
-```bash
-cd /workspace/tianji-yanxi
-python3 -m http.server 8765
-```
-
-打开 http://127.0.0.1:8765/
-
-## 参考开源（索引，不镜像语料全文）
-
-- [nihai-tianji-corpus](https://github.com/Renhuai123/nihai-tianji-corpus)（语料 CC BY-NC-SA 4.0 / 代码 MIT）
-- [ziwei-doushu](https://github.com/renhuai123/ziwei-doushu)
-- [nihaixia-knowledge-graph](https://github.com/zenoyang-ai/nihaixia-knowledge-graph)
-- [nihaisha-tianji](https://github.com/jonhnsonzz/nihaisha-tianji)
