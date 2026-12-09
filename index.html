@@ -8,7 +8,7 @@
   <meta name="description" content="天纪研习：倪海厦《天纪》体系的站内文字讲义。天道紫微、人道六十四卦、地道堪舆与铁板神数，可直接阅读。仅供非商业学习研究。">
   <title>天纪研习 · 倪海厦天纪文字讲义</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/styles.css?v=20261209r4">
+  <link rel="stylesheet" href="css/styles.css?v=20261209r5">
 </head>
 <body>
   <a class="skip" href="#main">跳到正文</a>
@@ -29,7 +29,7 @@
       </a>
       <div class="bar-right">
         <p class="brand-note">文字讲义 · 非商业学习</p>
-        <a class="back-forum" href="https://forum.lubian.site/#discover">‹ 返回炉边</a>
+        <a class="back-forum" href="/#discover" data-forum-back>‹ 返回炉边</a>
       </div>
     </div>
     <nav id="top-nav" class="top-nav" aria-label="栏目"></nav>
@@ -47,17 +47,25 @@
   <footer class="site-footer">
     <div class="wrap footer-inner">
       <p class="disclaimer">《天纪》课程内容的著作权归倪海厦先生及其权利继承人所有。本站只提供我们自行撰写的文字讲义、概念梳理与课程目录索引，不收录讲义全文、逐字稿或大量原话。内容仅供非商业学习研究，不能代替专业意见，也不构成决策依据。</p>
-      <p class="colophon">本地阅读 · 无账号 · 无付费 · 无追踪 · <a class="back-forum" href="https://forum.lubian.site/#discover">‹ 返回炉边</a></p>
+      <p class="colophon">本地阅读 · 无账号 · 无付费 · 无追踪 · <a class="back-forum" href="/#discover" data-forum-back>‹ 返回炉边</a></p>
     </div>
   </footer>
 
   <button class="to-top" id="to-top" type="button" hidden aria-label="回到顶部">↑</button>
 
-  <script src="js/content.js?v=20261209r4"></script>
-  <script src="js/reading-tiandao.js?v=20261209r4"></script>
-  <script src="js/reading-rendao.js?v=20261209r4"></script>
-  <script src="js/reading-didao.js?v=20261209r4"></script>
-  <script src="js/reading-tieban.js?v=20261209r4"></script>
-  <script src="js/app.js?v=20261209r4"></script>
+  <script src="js/content.js?v=20261209r5"></script>
+  <script src="js/reading-tiandao.js?v=20261209r5"></script>
+  <script src="js/reading-rendao.js?v=20261209r5"></script>
+  <script src="js/reading-didao.js?v=20261209r5"></script>
+  <script src="js/reading-tieban.js?v=20261209r5"></script>
+  <script src="js/app.js?v=20261209r5"></script>
+  <script>
+    /* 「返回炉边」：在 forum.lubian.site 下用 /#discover；在 GitHub Pages 等其他地址下用论坛的绝对地址。 */
+    (function () {
+      if (location.hostname === "forum.lubian.site") return;
+      var links = document.querySelectorAll("[data-forum-back]");
+      for (var i = 0; i < links.length; i++) links[i].setAttribute("href", "https://forum.lubian.site/#discover");
+    })();
+  </script>
 </body>
 </html>
